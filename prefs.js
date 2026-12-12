@@ -13,7 +13,7 @@ export default class DisplayModesPreferences extends ExtensionPreferences {
         window.set_default_size(600, 0);
         window.set_size_request(-1, 445);
 
-        const page = new Adw.PreferencesPage({title: 'Display Modes'});
+        const page = new Adw.PreferencesPage({title: 'Gnome Display Modes'});
         window.add(page);
 
         const group = new Adw.PreferencesGroup({
@@ -39,7 +39,7 @@ export default class DisplayModesPreferences extends ExtensionPreferences {
                     try {
                         layout = JSON.parse(json);
                     } catch (e) {
-                        console.error(`Display Modes: failed to parse layout slot ${slot}`, e);
+                        console.error(`Gnome Display Modes: failed to parse layout slot ${slot}`, e);
                     }
                 }
 
@@ -89,7 +89,7 @@ export default class DisplayModesPreferences extends ExtensionPreferences {
                                 settings.set_strv('layouts', current);
                                 buildRows();
                             } catch (e) {
-                                console.error(`Display Modes: failed to rename layout slot ${slot}`, e);
+                                console.error(`Gnome Display Modes: failed to rename layout slot ${slot}`, e);
                             }
                         }
                     });

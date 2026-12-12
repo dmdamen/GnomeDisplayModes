@@ -1,4 +1,4 @@
-# Display Modes
+# Gnome Display Modes
 
 **NOTE: THIS CODE IS 100% AI GENERATED**
 
@@ -30,7 +30,7 @@ GNOME Shell 45, 46, 47, 48, 49, 50, 51
 1. Clone this repository into your GNOME Shell extensions directory:
 
    ```bash
-   git clone https://github.com/dmdamen/DisplayToggler.git \
+   git clone https://github.com/dmdamen/GnomeDisplayModes.git \
      ~/.local/share/gnome-shell/extensions/display-modes@dmdamen.github.io
    ```
 

@@ -1,5 +1,5 @@
 {
-    "name": "Display Modes",
+    "name": "Gnome Display Modes",
     "description": "Quickly switch between predefined display configurations from the top bar",
     "uuid": "display-modes@dmdamen.github.io",
     "shell-version": ["45", "46", "47", "48", "49", "50", "51"],
