@@ -30,7 +30,7 @@ GNOME Shell 45, 46, 47, 48, 49, 50, 51
 1. Clone this repository into your GNOME Shell extensions directory:
 
    ```bash
-   git clone https://github.com/dmdamen/GnomeDisplayModes.git \
+   git clone https://github.com/dmdamen/DisplayModes.git \
      ~/.local/share/gnome-shell/extensions/gnome-display-modes@dmdamen.github.io
    ```
 
