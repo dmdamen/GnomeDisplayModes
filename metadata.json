@@ -1,8 +1,8 @@
 {
-    "name": "Gnome Display Modes",
+    "name": "Display Modes",
     "description": "Quickly switch between predefined display configurations from the top bar",
-    "uuid": "display-modes@dmdamen.github.io",
+    "uuid": "gnome-display-modes@dmdamen.github.io",
     "shell-version": ["45", "46", "47", "48", "49", "50", "51"],
     "version": 1,
-    "settings-schema": "org.gnome.shell.extensions.display-modes"
+    "settings-schema": "org.gnome.shell.extensions.gnome-display-modes"
 }

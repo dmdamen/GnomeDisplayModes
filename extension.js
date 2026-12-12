@@ -144,7 +144,7 @@ class LayoutIcon extends St.DrawingArea {
 const DisplayModes = GObject.registerClass(
 class DisplayModes extends PanelMenu.Button {
     _init(ext) {
-        super._init(0.0, 'Gnome Display Modes');
+        super._init(0.0, 'Display Modes');
 
         this._ext = ext;
         this._settings = ext.getSettings();
@@ -183,7 +183,7 @@ class DisplayModes extends PanelMenu.Button {
                 const count = parseInt(usageCounts[i] || '0', 10) || 0;
                 parsed.push({layout, index: i, count});
             } catch (e) {
-                console.error(`Gnome Display Modes: failed to parse layout slot ${i}`, e);
+                console.error(`Display Modes: failed to parse layout slot ${i}`, e);
                 continue;
             }
         }
@@ -208,7 +208,7 @@ class DisplayModes extends PanelMenu.Button {
                 return; // stale reply, or indicator already destroyed
             this._populateMenu(parsed, currentState);
         }).catch(e => {
-            console.error('Gnome Display Modes: failed to build menu', e);
+            console.error('Display Modes: failed to build menu', e);
         });
     }
 
@@ -331,7 +331,7 @@ export default class DisplayModesExtension extends Extension {
     applySavedLayout(layout) {
         const persistent = !this._settings.get_boolean('confirm-switch');
         applyLayout(layout, persistent).catch(e => {
-            Main.notifyError('Gnome Display Modes', e.message);
+            Main.notifyError('Display Modes', e.message);
         });
     }
 
@@ -348,7 +348,7 @@ export default class DisplayModesExtension extends Extension {
         try {
             layout = parseLayout(layouts[slotIndex]);
         } catch (e) {
-            console.error(`Gnome Display Modes: failed to parse layout slot ${slotIndex} for restore`, e);
+            console.error(`Display Modes: failed to parse layout slot ${slotIndex} for restore`, e);
             return;
         }
 
@@ -361,9 +361,9 @@ export default class DisplayModesExtension extends Extension {
                 if (!isActiveLayout(layout, state))
                     this.applySavedLayout(layout);
             }, e => {
-                console.error('Gnome Display Modes: failed to get current state for restore', e);
+                console.error('Display Modes: failed to get current state for restore', e);
             }).catch(e => {
-                console.error('Gnome Display Modes: failed to restore layout', e);
+                console.error('Display Modes: failed to restore layout', e);
             });
             return GLib.SOURCE_REMOVE;
         });

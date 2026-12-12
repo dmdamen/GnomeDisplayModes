@@ -1,4 +1,4 @@
-# Gnome Display Modes
+# Display Modes
 
 **NOTE: THIS CODE IS 100% AI GENERATED**
 
@@ -31,13 +31,13 @@ GNOME Shell 45, 46, 47, 48, 49, 50, 51
 
    ```bash
    git clone https://github.com/dmdamen/GnomeDisplayModes.git \
-     ~/.local/share/gnome-shell/extensions/display-modes@dmdamen.github.io
+     ~/.local/share/gnome-shell/extensions/gnome-display-modes@dmdamen.github.io
    ```
 
 2. Compile the GSettings schema:
 
    ```bash
-   glib-compile-schemas ~/.local/share/gnome-shell/extensions/display-modes@dmdamen.github.io/schemas/
+   glib-compile-schemas ~/.local/share/gnome-shell/extensions/gnome-display-modes@dmdamen.github.io/schemas/
    ```
 
 3. Restart GNOME Shell (log out and back in on Wayland, or press `Alt+F2` → `r` on X11).
@@ -45,7 +45,7 @@ GNOME Shell 45, 46, 47, 48, 49, 50, 51
 4. Enable the extension:
 
    ```bash
-   gnome-extensions enable display-modes@dmdamen.github.io
+   gnome-extensions enable gnome-display-modes@dmdamen.github.io
    ```
 
 ## Usage

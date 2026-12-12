@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <schemalist>
-  <schema id="org.gnome.shell.extensions.display-modes"
-          path="/org/gnome/shell/extensions/display-modes/">
+  <schema id="org.gnome.shell.extensions.gnome-display-modes"
+          path="/org/gnome/shell/extensions/gnome-display-modes/">
     <key name="layouts" type="as">
       <default>['', '', '', '', '']</default>
       <summary>Saved display layouts</summary>
